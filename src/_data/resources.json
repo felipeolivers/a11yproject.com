@@ -815,6 +815,12 @@
 			"url": "https://hexnaw.com/"
 		},
 		{
+			"title": "Miranfe Color Contrast Checker",
+			"description": "Free client-side WCAG 2.2 AA and AAA color contrast checker that runs locally in the browser with no sign-up required.",
+			"additional": "Miranfe",
+			"url": "https://developers.miranfe.com/tools/contrast-checker/"
+		},
+		{
 			"title": "Pika",
 			"description": "An open-source colour picker app for macOS.",
 			"additional": "Super High Fives",
